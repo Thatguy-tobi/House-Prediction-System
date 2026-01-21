@@ -1,4 +1,4 @@
-from flask import Flask, render_to_view, request, render_template
+from flask import Flask, request, render_template
 import pandas as pd
 import pickle
 import os
@@ -26,4 +26,5 @@ def predict():
     return render_template('index.html', prediction_text=f'Estimated House Price: ${output:,}')
 
 if __name__ == "__main__":
+
     app.run(debug=True)
