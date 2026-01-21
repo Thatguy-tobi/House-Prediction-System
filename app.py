@@ -6,7 +6,7 @@ import os
 app = Flask(__name__)
 
 # Load the pickle model
-model_path = os.path.join('model', 'house_price_model.pkl')
+model_path = os.path.join('models', 'house_price_model.pkl')
 with open(model_path, 'rb') as f:
     model = pickle.load(f)
 
@@ -28,3 +28,4 @@ def predict():
 if __name__ == "__main__":
 
     app.run(debug=True)
+
